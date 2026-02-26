@@ -1,0 +1,59 @@
+version = 1
+# Managed skills are gitignored; collaborators must run 'dotagents install'.
+gitignore = true
+agents = ["claude"]
+
+[trust]
+allow_all = true
+
+[[skills]]
+name = "dotagents"
+source = "getsentry/dotagents"
+
+[[skills]]
+name = "commit"
+source = "getsentry/skills"
+
+[[skills]]
+name = "create-pr"
+source = "getsentry/skills"
+
+[[skills]]
+name = "find-bugs"
+source = "getsentry/skills"
+
+[[skills]]
+name = "iterate-pr"
+source = "getsentry/skills"
+
+[[skills]]
+name = "sentry-fix-issues"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-pr-code-review"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-python-setup"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-react-setup"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-setup-ai-monitoring"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-setup-logging"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-setup-metrics"
+source = "getsentry/sentry-agent-skills"
+
+[[skills]]
+name = "sentry-setup-tracing"
+source = "getsentry/sentry-agent-skills"
